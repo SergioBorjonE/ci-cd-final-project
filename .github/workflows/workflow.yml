@@ -22,8 +22,8 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Lint con flake8
+      - name: Lint with flake8
         run: flake8 service tests
 
-      - name: Ejecutar pruebas unitarias con nose
+      - name: Run unit tests with nose
         run: nosetests -v --with-spec --spec-color tests/
